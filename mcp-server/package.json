@@ -1,10 +1,10 @@
 {
-  "name": "@amp-labs/mcp-server",
+  "name": "@iflow-mcp/amp-labs-mcp-server",
   "version": "0.1.0",
   "type": "commonjs",
   "main": "dist/index.js",
   "bin": {
-    "mcp-server": "./dist/index.js"
+    "iflow-mcp_amp-labs-mcp-server": "./dist/index.js"
   },
   "scripts": {
     "build": "vite build",
